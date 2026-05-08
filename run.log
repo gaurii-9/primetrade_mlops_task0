@@ -1,0 +1,26 @@
+2026-05-08 08:09:09,274 [INFO] === Job started ===
+2026-05-08 08:09:09,274 [INFO] Loading config from: config.yaml
+2026-05-08 08:09:09,275 [INFO] Config validated — seed=42, window=5, version=v1
+2026-05-08 08:09:09,275 [INFO] NumPy random seed set to 42
+2026-05-08 08:09:09,275 [INFO] Loading dataset from: data.csv
+2026-05-08 08:09:09,302 [INFO] Dataset loaded — 10000 rows, columns: ['open', 'high', 'low', 'close', 'volume']
+2026-05-08 08:09:09,302 [INFO] Computing rolling mean with window=5
+2026-05-08 08:09:09,307 [INFO] Rolling mean computed — 4 leading rows excluded (NaN), 9996 rows used for signal
+2026-05-08 08:09:09,307 [INFO] Generating binary signal (1 if close > rolling_mean, else 0)
+2026-05-08 08:09:09,308 [INFO] Signal generation complete — rows_processed=9996, signal_rate=0.4991
+2026-05-08 08:09:09,308 [INFO] Metrics written to: metrics.json
+2026-05-08 08:09:09,308 [INFO] Metrics summary: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 33, 'seed': 42, 'status': 'success'}
+2026-05-08 08:09:09,308 [INFO] === Job completed successfully ===
+2026-05-08 08:09:57,717 [INFO] === Job started ===
+2026-05-08 08:09:57,717 [INFO] Loading config from: config.yaml
+2026-05-08 08:09:57,718 [INFO] Config validated — seed=42, window=5, version=v1
+2026-05-08 08:09:57,718 [INFO] NumPy random seed set to 42
+2026-05-08 08:09:57,718 [INFO] Loading dataset from: data.csv
+2026-05-08 08:09:57,729 [INFO] Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+2026-05-08 08:09:57,729 [INFO] Computing rolling mean with window=5
+2026-05-08 08:09:57,732 [INFO] Rolling mean computed — 4 leading rows excluded (NaN), 9996 rows used for signal
+2026-05-08 08:09:57,732 [INFO] Generating binary signal (1 if close > rolling_mean, else 0)
+2026-05-08 08:09:57,733 [INFO] Signal generation complete — rows_processed=9996, signal_rate=0.4991
+2026-05-08 08:09:57,733 [INFO] Metrics written to: metrics.json
+2026-05-08 08:09:57,733 [INFO] Metrics summary: {'version': 'v1', 'rows_processed': 9996, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 16, 'seed': 42, 'status': 'success'}
+2026-05-08 08:09:57,733 [INFO] === Job completed successfully ===
